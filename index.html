@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¡Felices 13, Guadalupe! 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <main class="card">
+    <header class="header">
+      <h1>¡Feliz cumple, <span class="name">Guadalupe</span>! 🎂🎉</h1>
+      <p class="subtitle">Hoy celebramos tus <strong>13</strong> años</p>
+    </header>
+
+    <section class="message-area">
+      <div id="typewriter" aria-live="polite"></div>
+
+      <div class="controls">
+        <button id="prev" class="btn" aria-label="Mensaje anterior">◀</button>
+        <button id="confettiBtn" class="btn primary" aria-label="Lanzar confeti">Confeti 🎊</button>
+        <button id="next" class="btn" aria-label="Siguiente mensaje">▶</button>
+      </div>
+
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Con cariño, Clara 🫶<br/>
+        <small>Hecho con JavaScript y mucho amor.</small>
+      </p>
+    </footer>
+  </main>
+
+  <!-- Globos decorativos -->
+  <div class="balloon b1">🎈</div>
+  <div class="balloon b2">🎈</div>
+  <div class="balloon b3">🎈</div>
+  <div class="balloon b4">🎈</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
